@@ -1,19 +1,16 @@
-<!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amir Hamza | Digital Marketer & Business Strategist</title>
     
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -34,7 +31,6 @@
         }
     </script>
 
-    <!-- Custom CSS -->
     <style>
         body { background-color: #050814; color: #e2e8f0; overflow-x: hidden; }
         
@@ -64,7 +60,6 @@
         }
         .hero-img-anim {
             opacity: 0;
-            /* Runs only once on load, then stays static */
             animation: heroZoomIn 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
         }
 
@@ -153,54 +148,47 @@
 </head>
 <body class="antialiased font-body relative">
 
-    <!-- Background Glow Elements -->
     <div class="glow-orb orb-1"></div>
     <div class="glow-orb orb-2"></div>
 
-    <!-- Navigation -->
     <header class="fixed top-0 w-full z-50 glass-nav transition-all duration-300 load-fade-down" id="navbar">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <!-- ডট রিমুভ করে স্পেস দেওয়া হয়েছে -->
+            
             <a href="#" class="text-2xl font-bold font-sans tracking-wide">
                 Amir <span class="text-gradient">Hamza</span>
             </a>
             
-            <!-- Desktop Menu -->
             <nav class="hidden md:flex space-x-8 items-center font-medium">
                 <a href="#home" class="hover:text-primary transition-colors">Home</a>
                 <a href="#about" class="hover:text-primary transition-colors">About</a>
                 <a href="#services" class="hover:text-primary transition-colors">Services</a>
-                <a href="#reviews" class="hover:text-primary transition-colors">Reviews</a>
+                <a href="#testimonials" class="hover:text-primary transition-colors">Testimonials</a>
                 <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
-                <!-- Order Now button with highly attractive animation -->
                 <a href="https://www.fiverr.com/s/pdEbP9o" target="_blank" class="bg-gradient-btn animated-pulse-btn btn-shimmer px-6 py-2 rounded-full text-white font-semibold flex items-center gap-2">
                     Order Now <i class="fa-solid fa-arrow-right"></i>
                 </a>
             </nav>
 
-            <!-- Mobile Menu Toggle -->
             <button class="md:hidden text-2xl focus:outline-none text-white" id="mobile-menu-btn">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
-        <!-- Mobile Menu -->
         <div class="md:hidden hidden absolute top-full left-0 w-full glass-nav flex-col text-center py-4 space-y-4 shadow-xl" id="mobile-menu">
             <a href="#home" class="block hover:text-primary">Home</a>
             <a href="#about" class="block hover:text-primary">About</a>
             <a href="#services" class="block hover:text-primary">Services</a>
+            <a href="#testimonials" class="block hover:text-primary">Testimonials</a>
             <a href="#contact" class="block hover:text-primary">Contact</a>
             <a href="https://www.fiverr.com/s/pdEbP9o" target="_blank" class="block text-primary font-bold">Order Now</a>
         </div>
     </header>
 
-    <!-- Hero Section -->
     <section id="home" class="min-h-screen flex items-center justify-center pt-28 pb-12 px-6 relative">
         <div class="container mx-auto grid md:grid-cols-2 gap-12 lg:gap-8 items-center">
             
-            <!-- Hero Text (Left Side) - With Load Animation -->
             <div class="space-y-6 md:pr-4">
                 <div class="load-fade-up inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 text-primary font-medium text-sm mb-1" style="animation-delay: 0.2s;">
-                    👋 Hi, I'm Amir Hamza
+                     Hi, I'm Amir Hamza
                 </div>
                 <h1 class="load-fade-up text-[2.75rem] md:text-5xl lg:text-[4.2rem] font-bold leading-[1.1] font-sans" style="animation-delay: 0.4s;">
                     Helping Businesses Grow Through <br> 
@@ -210,7 +198,7 @@
                     I am a Digital Marketer specializing in Social Media Growth and Online Branding. I help businesses build a strong online presence through strategic content and digital marketing strategies.
                 </p>
                 <div class="load-fade-up flex flex-wrap gap-4 pt-4" style="animation-delay: 0.8s;">
-                    <a href="https://tinyurl.com/3wh56d3r" target="_blank" class="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-3.5 rounded-full font-semibold transition-all shadow-lg shadow-green-500/30 flex items-center gap-2 hover:scale-105">
+                    <a href="https://wa.me/8801402372259" target="_blank" class="bg-[#25D366] hover:bg-[#1ebd5b] text-white px-8 py-3.5 rounded-full font-semibold transition-all shadow-lg shadow-green-500/30 flex items-center gap-2 hover:scale-105">
                         <i class="fa-brands fa-whatsapp text-xl"></i> Chat on WhatsApp
                     </a>
                     <a href="#about" class="px-8 py-3.5 rounded-full font-semibold border border-white/20 hover:bg-white/10 transition-all hover:scale-105">
@@ -231,7 +219,6 @@
                 </div>
             </div>
             
-            <!-- Hero Image Section - One Time Animation on Load -->
             <div class="flex justify-center md:justify-end hero-image-container md:-mt-16 lg:-mt-20">
                 <div class="hero-img-anim user-profile-frame w-[280px] sm:w-[320px] md:w-[380px] lg:w-[460px] aspect-square" style="animation-delay: 0.5s;">
                     <img src="https://i.postimg.cc/jdPNcm4G/Untitled-design-(1).png" alt="Amir Hamza Hero Image" class="w-full h-full object-cover rounded-[1.7rem]">
@@ -241,7 +228,6 @@
         </div>
     </section>
 
-    <!-- About Section -->
     <section id="about" class="py-20 px-6 relative z-10 overflow-hidden">
         <div class="container mx-auto grid md:grid-cols-2 gap-16 items-center">
             <div class="reveal-left relative">
@@ -273,7 +259,6 @@
         </div>
     </section>
 
-    <!-- Services Section -->
     <section id="services" class="py-24 px-6 bg-white/5 border-y border-white/5 relative">
         <div class="container mx-auto text-center max-w-3xl mb-16 reveal">
             <h2 class="text-3xl md:text-5xl font-bold font-sans mb-4">How I Can <span class="text-gradient">Help You</span></h2>
@@ -307,7 +292,7 @@
             </div>
 
             <div class="glass-card p-8 reveal">
-                <div class="w-14 h-14 rounded-2xl bg-pink-500/20 text-pink-400 flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-pen-nib"></i></div>
+                <div class="w-14 h-14 rounded-2xl bg-pink-500/20 text-pink-400 flex items-center justify-center text-2xl mb-6"><i class="fa-solid fa-bezier-curve"></i></div>
                 <h3 class="text-xl font-semibold mb-3 text-white">Graphic Design</h3>
                 <p class="text-sm text-gray-400">Stunning visuals that capture attention and represent your brand identity.</p>
             </div>
@@ -332,7 +317,6 @@
         </div>
     </section>
 
-    <!-- Why Choose Me Section -->
     <section class="py-24 px-6 container mx-auto overflow-hidden">
         <div class="text-center max-w-2xl mx-auto mb-16 reveal">
             <h2 class="text-3xl md:text-5xl font-bold font-sans mb-4">Why <span class="text-gradient">Choose Me?</span></h2>
@@ -370,19 +354,19 @@
         </div>
     </section>
 
-    <!-- Client Reviews Section -->
-    <section id="reviews" class="py-24 px-6 bg-white/5 border-y border-white/5">
+    <section id="testimonials" class="py-24 px-6 bg-white/5 border-y border-white/5">
         <div class="container mx-auto text-center max-w-2xl mb-16 reveal">
-            <h2 class="text-3xl md:text-5xl font-bold font-sans mb-4">Client <span class="text-gradient">Reviews</span></h2>
-            <p class="text-gray-400">Honest feedback from people and brands I've helped grow.</p>
+            <h2 class="text-3xl md:text-5xl font-bold font-sans mb-4">Client <span class="text-gradient">Success Stories</span></h2>
+            <p class="text-gray-400">The impact of my work through the eyes of my clients.</p>
         </div>
 
         <div class="container mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
             <div class="glass-card p-6 reveal">
                 <p class="text-gray-300 text-sm mb-6">Amir Hamza handled our social media marketing professionally. The strategy and content quality helped improve our engagement and audience reach significantly. Communication was smooth throughout the project.</p>
                 <div class="flex items-center gap-3">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="David Chen" class="w-10 h-10 rounded-full object-cover border border-white/20">
-                    <div><h4 class="font-bold text-white text-sm">David Chen</h4><p class="text-xs text-gray-400">CEO, TechFlow Solutions</p></div>
+                    <img src="https://i.postimg.cc/Nfc4x83z/Green-and-White-Modern-Digital-Marketing-Agency-Professional-Instagram-Post-(3).png" alt="David Chen" class="w-10 h-10 rounded-full object-cover border border-white/20">
+                    <div><h4 class="font-bold text-white text-sm">David Chen</h4></div>
                 </div>
             </div>
             
@@ -390,23 +374,23 @@
                 <p class="text-gray-300 text-sm mb-6">Everything was delivered as promised. The communication, creativity, and execution made the entire experience easy and stress-free.</p>
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-10 rounded-full bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold text-lg border border-pink-500/30">J</div>
-                    <div><h4 class="font-bold text-white text-sm">Jessica Lee</h4><p class="text-xs text-gray-400">Event Strategist</p></div>
+                    <div><h4 class="font-bold text-white text-sm">Jessica Lee</h4></div>
                 </div>
             </div>
 
             <div class="glass-card p-6 reveal" style="transition-delay: 0.2s;">
                 <p class="text-gray-300 text-sm mb-6">Great experience working together. The video editing and creative work were clean, modern, and aligned with our business goals.</p>
                 <div class="flex items-center gap-3">
-                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Mark Thompson" class="w-10 h-10 rounded-full object-cover border border-white/20">
-                    <div><h4 class="font-bold text-white text-sm">Mark Thompson</h4><p class="text-xs text-gray-400">Marketing Director, E-com Labs</p></div>
+                    <img src="https://i.postimg.cc/Y0kV1JBS/Green-and-White-Modern-Digital-Marketing-Agency-Professional-Instagram-Post.png" alt="Mark Thompson" class="w-10 h-10 rounded-full object-cover border border-white/20">
+                    <div><h4 class="font-bold text-white text-sm">Mark Thompson</h4></div>
                 </div>
             </div>
             
             <div class="glass-card p-6 reveal md:col-span-2 lg:col-span-3 border border-primary/30 bg-primary/5">
                 <p class="text-gray-200 text-base md:text-lg mb-6 font-normal">Working with Amir Hamza was a smooth and professional experience. The marketing strategy was well-planned, communication was consistent, and the overall execution exceeded expectations. We saw clear improvements in audience engagement, brand visibility, and social media performance within a short period of time. Highly recommended for anyone looking to grow their online presence effectively.</p>
                 <div class="flex items-center gap-3">
-                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80" alt="James Wilson" class="w-12 h-12 rounded-full object-cover border-2 border-primary/50">
-                    <div><h4 class="font-bold text-white">James Wilson</h4><p class="text-sm text-gray-400">Project Manager, Blue Horizon</p></div>
+                    <img src="https://i.postimg.cc/bNfmK0Kb/63cb23a0-fc06-4183-b831-7333db676c67.png" alt="James Wilson" class="w-12 h-12 rounded-full object-cover border-2 border-primary/50">
+                    <div><h4 class="font-bold text-white">James Wilson</h4></div>
                 </div>
             </div>
 
@@ -414,29 +398,28 @@
                 <p class="text-gray-300 text-sm mb-6">Amir Hamza is highly skilled and reliable. His SEO strategy and content optimization helped improve our channel performance and audience growth.</p>
                 <div class="flex items-center gap-3">
                     <div class="w-10 h-10 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-lg border border-blue-500/30">M</div>
-                    <div><h4 class="font-bold text-white text-sm">Michael Brown</h4><p class="text-xs text-gray-400">YouTube Content Creator</p></div>
+                    <div><h4 class="font-bold text-white text-sm">Michael Brown</h4></div>
                 </div>
             </div>
 
             <div class="glass-card p-6 reveal" style="transition-delay: 0.1s;">
                 <p class="text-gray-300 text-sm mb-6">Professional, creative, and detail-oriented. The content quality and branding direction were impressive, and the collaboration was smooth.</p>
                 <div class="flex items-center gap-3">
-                    <img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?auto=format&fit=crop&w=100&q=80" alt="Robert Foster" class="w-10 h-10 rounded-full object-cover border border-white/20">
-                    <div><h4 class="font-bold text-white text-sm">Robert Foster</h4><p class="text-xs text-gray-400">Apparel Brand Owner</p></div>
+                    <img src="https://i.postimg.cc/VLq7yZ90/Green-and-White-Modern-Digital-Marketing-Agency-Professional-Instagram-Post-(2).png" alt="Robert Foster" class="w-10 h-10 rounded-full object-cover border border-white/20">
+                    <div><h4 class="font-bold text-white text-sm">Robert Foster</h4></div>
                 </div>
             </div>
 
             <div class="glass-card p-6 reveal" style="transition-delay: 0.2s;">
                 <p class="text-gray-300 text-sm mb-6">The content strategy was well planned and matched our brand perfectly. Everything was delivered on time, and the overall collaboration experience was very professional.</p>
                 <div class="flex items-center gap-3">
-                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Sarah Jenkins" class="w-10 h-10 rounded-full object-cover border border-white/20">
-                    <div><h4 class="font-bold text-white text-sm">Sarah Jenkins</h4><p class="text-xs text-gray-400">Founder, Bloom Digital</p></div>
+                    <img src="https://i.postimg.cc/fW6FQ06C/Green-and-White-Modern-Digital-Marketing-Agency-Professional-Instagram-Post-(1).png" alt="Sarah Jenkins" class="w-10 h-10 rounded-full object-cover border border-white/20">
+                    <div><h4 class="font-bold text-white text-sm">Sarah Jenkins</h4></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
     <section class="py-24 px-6 relative overflow-hidden" id="contact">
         <div class="absolute inset-0 bg-gradient-to-br from-blue-900/40 via-purple-900/40 to-dark z-0"></div>
         <div class="container mx-auto max-w-4xl glass-card p-12 text-center relative z-10 reveal border border-white/20">
@@ -455,112 +438,95 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="border-t border-white/10 bg-[#02040a] pt-16 pb-8 px-6">
-        <div class="container mx-auto grid md:grid-cols-3 gap-12 mb-12">
-            <div class="space-y-4 reveal">
-                <!-- ডট রিমুভ করা হয়েছে -->
-                <a href="#" class="text-2xl font-bold font-sans tracking-wide block">
+    <footer class="border-t border-white/10 bg-[#02040a] pt-20 pb-10 px-6">
+        <div class="container mx-auto grid md:grid-cols-3 gap-12 mb-16">
+            
+            <div class="space-y-6 reveal">
+                <a href="#" class="text-3xl font-bold font-sans tracking-wide block">
                     Amir <span class="text-gradient">Hamza</span>
                 </a>
-                <p class="text-gray-400 text-sm">Digital Marketing Expert & Business Growth Strategist. Helping businesses scale through result-driven digital solutions.</p>
+                <p class="text-gray-300 text-base leading-relaxed">
+                    Digital Marketing Expert & Business Growth Strategist. Helping businesses scale through result-driven digital solutions.
+                </p>
                 <div class="flex gap-4 pt-2">
-                    <a href="https://www.facebook.com/hm.amir.hamza.912715" target="_blank" class="text-gray-400 hover:text-[#1877F2] transition-colors text-xl"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="https://www.instagram.com/freelancer.2422/" target="_blank" class="text-gray-400 hover:text-[#E1306C] transition-colors text-xl"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://linkedin.com/in/amirhamzafreelancer" target="_blank" class="text-gray-400 hover:text-[#0077B5] transition-colors text-xl"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.facebook.com/hm.amir.hamza.912715" target="_blank" class="w-10 h-10 rounded-full flex items-center justify-center text-lg social-btn fb-btn transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/freelancer.2422/" target="_blank" class="w-10 h-10 rounded-full flex items-center justify-center text-lg social-btn ig-btn transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/amirhamzafreelancer" target="_blank" class="w-10 h-10 rounded-full flex items-center justify-center text-lg social-btn in-btn transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
                 </div>
             </div>
-
-            <div class="reveal" style="transition-delay: 0.1s;">
-                <h4 class="text-white font-bold mb-4">Quick Links</h4>
-                <ul class="space-y-2 text-gray-400">
-                    <li><a href="#home" class="hover:text-primary transition-colors">Home</a></li>
-                    <li><a href="#about" class="hover:text-primary transition-colors">About</a></li>
-                    <li><a href="#services" class="hover:text-primary transition-colors">Services</a></li>
-                    <li><a href="#contact" class="hover:text-primary transition-colors">Contact</a></li>
-                </ul>
+            
+            <div class="space-y-6 reveal" style="transition-delay: 0.1s;">
+                <h4 class="text-xl text-white font-bold font-sans">Quick Links</h4>
+                <div class="flex flex-col space-y-3 text-base text-gray-300">
+                    <a href="#home" class="hover:text-primary transition-all duration-300 hover:translate-x-2 inline-block w-max">Home</a>
+                    <a href="#about" class="hover:text-primary transition-all duration-300 hover:translate-x-2 inline-block w-max">About</a>
+                    <a href="#services" class="hover:text-primary transition-all duration-300 hover:translate-x-2 inline-block w-max">Services</a>
+                    <a href="#testimonials" class="hover:text-primary transition-all duration-300 hover:translate-x-2 inline-block w-max">Testimonials</a>
+                    <a href="#contact" class="hover:text-primary transition-all duration-300 hover:translate-x-2 inline-block w-max">Contact</a>
+                </div>
             </div>
-
-            <div class="reveal" style="transition-delay: 0.2s;">
-                <h4 class="text-white font-bold mb-4">Contact Info</h4>
-                <ul class="space-y-4 text-gray-400">
-                    <li class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-primary"><i class="fa-solid fa-envelope"></i></div>
-                        <div>
-                            <p class="text-xs text-gray-500">Email</p>
-                            <a href="mailto:digitalamirhamza@gmail.com" class="hover:text-white transition-colors">digitalamirhamza@gmail.com</a>
-                        </div>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-green-500"><i class="fa-brands fa-whatsapp text-lg"></i></div>
-                        <div>
-                            <p class="text-xs text-gray-500">WhatsApp</p>
-                            <a href="https://tinyurl.com/3wh56d3r" target="_blank" class="hover:text-white transition-colors">+880 1402-372259</a>
-                        </div>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-secondary"><i class="fa-solid fa-location-dot"></i></div>
-                        <div>
-                            <p class="text-xs text-gray-500">Location</p>
-                            <p>Dhaka, Bangladesh</p>
-                        </div>
-                    </li>
-                </ul>
+            
+            <div class="space-y-6 reveal" style="transition-delay: 0.2s;">
+                <h4 class="text-xl text-white font-bold font-sans">Contact Info</h4>
+                <div class="flex flex-col space-y-4 text-base text-gray-300">
+                    <a href="mailto:digitalamirhamza@gmail.com" class="flex items-center gap-3 hover:text-primary transition-colors group">
+                        <i class="fa-solid fa-envelope text-primary group-hover:scale-125 transition-transform duration-300"></i> digitalamirhamza@gmail.com
+                    </a>
+                    <a href="https://wa.me/8801402372259" target="_blank" class="flex items-center gap-3 hover:text-green-400 transition-colors group">
+                        <i class="fa-brands fa-whatsapp text-green-500 group-hover:scale-125 transition-transform duration-300 text-lg"></i> +880 1402372259
+                    </a>
+                    <div class="flex items-center gap-3 group">
+                        <i class="fa-solid fa-location-dot text-primary group-hover:scale-125 transition-transform duration-300"></i> Dhaka, Bangladesh
+                    </div>
+                </div>
             </div>
+            
         </div>
-
-        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10 text-gray-500 text-sm reveal">
-            <p>© 2026 Amir Hamza. All rights reserved.</p>
-            <a href="#home" class="hover:text-white transition-colors mt-4 md:mt-0 flex items-center gap-2">
-                Back to Top <i class="fa-solid fa-arrow-up"></i>
-            </a>
+        
+        <div class="container mx-auto border-t border-white/5 pt-8 text-center text-sm text-gray-500 reveal">
+            <p>&copy; 2026 Amir Hamza. All rights reserved.</p>
         </div>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://tinyurl.com/3wh56d3r" target="_blank" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg shadow-green-500/40 hover:scale-110 transition-transform hover:bg-[#1ebd5b]">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
-
-    <!-- JavaScript for Interactions -->
     <script>
         // Mobile Menu Toggle
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
-            menu.classList.toggle('flex');
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
         });
-        menu.querySelectorAll('a').forEach(link => {
+
+        // Close mobile menu on click
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
-                menu.classList.add('hidden');
-                menu.classList.remove('flex');
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
             });
         });
 
-        // Navbar blur effect on scroll
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('shadow-lg', 'bg-dark/80');
-            } else {
-                navbar.classList.remove('shadow-lg', 'bg-dark/80');
-            }
-        });
-
-        // Scroll Reveal Animations
-        const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
-        const revealOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
-        
-        const revealOnScroll = new IntersectionObserver(function(entries, observer) {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) return;
-                entry.target.classList.add('active');
-                observer.unobserve(entry.target);
+        // Scroll Reveal Logic
+        const reveals = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+        function checkReveal() {
+            const triggerBottom = window.innerHeight * 0.85;
+            reveals.forEach(reveal => {
+                const revealTop = reveal.getBoundingClientRect().top;
+                if (revealTop < triggerBottom) {
+                    reveal.classList.add('active');
+                }
             });
-        }, revealOptions);
-
-        revealElements.forEach(el => revealOnScroll.observe(el));
+        }
+        window.addEventListener('scroll', checkReveal);
+        window.addEventListener('load', checkReveal);
     </script>
 </body>
 </html>
+
+
